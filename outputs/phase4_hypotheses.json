@@ -1,0 +1,64 @@
+{
+  "H1": {
+    "d": -0.526,
+    "ci": [
+      -0.537,
+      -0.515
+    ],
+    "clustered_beta_pp": -16.99,
+    "p_adj": 0.0,
+    "verdict": "Supported"
+  },
+  "H2": {
+    "d": 1.139,
+    "ci": [
+      1.132,
+      1.146
+    ],
+    "clustered_beta_pp_per_hr": -3.36,
+    "p_adj": 0.0,
+    "verdict": "Supported"
+  },
+  "H3": {
+    "d": 0.002,
+    "ci": [
+      -0.004,
+      0.009
+    ],
+    "brk_base_pct": 2.22,
+    "brk_dec_pct": 2.25,
+    "p_adj": 0.8930345525162908,
+    "verdict": "Rejected"
+  },
+  "H4": {
+    "d": -0.001,
+    "ci": [
+      -0.008,
+      0.005
+    ],
+    "p_adj": 0.8930345525162908,
+    "verdict": "Rejected"
+  },
+  "H5": {
+    "d": 0.332,
+    "ci": [
+      0.325,
+      0.338
+    ],
+    "exp_base_pct": 19.94,
+    "exp_dec_pct": 33.84,
+    "kitagawa_mix_pp": -5.1,
+    "p_adj": 0.0,
+    "verdict": "Supported"
+  },
+  "H6": {
+    "d": -0.635,
+    "ci": [
+      -0.644,
+      -0.626
+    ],
+    "yoy_nonfest_drop_pp": -23.81,
+    "p_adj": 0.010435920002103546,
+    "verdict": "Rejected"
+  }
+}

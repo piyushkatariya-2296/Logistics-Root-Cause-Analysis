@@ -1,0 +1,55 @@
+{
+  "execution_id": "82459189-4000-4ec8-81f8-76ddb9f29b0f",
+  "notebook_path": "examples\\sample_analysis.ipynb",
+  "execution_timestamp": "2026-12-17T12:51:37.122175+00:00",
+  "random_seed": 42,
+  "reparameterized": false,
+  "outputs": [
+    {
+      "id": "mean_amount",
+      "value": 271.1,
+      "value_type": "float",
+      "source_cells": [
+        2
+      ],
+      "computation_hash": "1812f74ccd4568e2668157f089283f7d5da3a1d856d6e920a6d32a9f01259ec2",
+      "timestamp": "2026-12-17T12:51:37.166526+00:00"
+    },
+    {
+      "id": "mean_delivery_days",
+      "value": 2.2,
+      "value_type": "float",
+      "source_cells": [
+        2
+      ],
+      "computation_hash": "ac2734ca328f80d7cfa82c5b4718fc2bda5dd8af9c31d80c1cae954c0f8603b5",
+      "timestamp": "2026-12-17T12:51:37.166526+00:00"
+    }
+  ],
+  "transformations": [
+    {
+      "operation_name": "drop_missing_amount",
+      "operation_type": "cleaning",
+      "rows_before": 6,
+      "rows_after": 5,
+      "net_change": -1,
+      "timestamp": "2026-12-17T12:51:37.164527+00:00",
+      "success": true,
+      "error_message": null
+    }
+  ],
+  "statistical_comparisons": [
+    {
+      "test_type": "t-test",
+      "effect_size": 0.45,
+      "confidence_interval": [
+        0.12,
+        0.78
+      ],
+      "p_value": 0.021,
+      "source_cell": 2
+    }
+  ],
+  "deviations": [],
+  "manifest_hash": "942149bd152f0f9a008aa2949538e43367ccfe9aa8b1518c6176ebc46fe1b187"
+}

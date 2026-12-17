@@ -1,0 +1,565 @@
+{
+  "execution_id": "cd5db285-14b4-4d75-97ed-3f932623a9a7",
+  "notebook_path": "analysis.ipynb",
+  "execution_timestamp": "2026-12-17T13:09:29.471281+00:00",
+  "random_seed": 42,
+  "reparameterized": false,
+  "outputs": [
+    {
+      "id": "baseline_otd_pct",
+      "value": 92.51,
+      "value_type": "float",
+      "source_cells": [
+        7
+      ],
+      "computation_hash": "d92c252088123d661234babe5c8ddc0805df58c918f1e3834ad0b32d69bb3430",
+      "timestamp": "2026-12-17T13:10:12.950750+00:00"
+    },
+    {
+      "id": "causal_did_pp",
+      "value": -42.9,
+      "value_type": "float",
+      "source_cells": [
+        12
+      ],
+      "computation_hash": "7d6dde0e98c2b1dc3b0475a3f044a9aa2d6fae192c468ec4eb24b2b83966f430",
+      "timestamp": "2026-12-17T13:11:31.713776+00:00"
+    },
+    {
+      "id": "causal_placebo_date_pp",
+      "value": 0.55,
+      "value_type": "float",
+      "source_cells": [
+        12
+      ],
+      "computation_hash": "d7588202ffd49fe35b5b49dd94f7496f71ab7f589d02acd66fd6bc9a5caafae4",
+      "timestamp": "2026-12-17T13:11:31.713776+00:00"
+    },
+    {
+      "id": "causal_placebo_hub_pp",
+      "value": 0.31,
+      "value_type": "float",
+      "source_cells": [
+        12
+      ],
+      "computation_hash": "b2a3f8951ed6b4929436b28e70df08c795bc0174a988e4418d0563beff3514cb",
+      "timestamp": "2026-12-17T13:11:31.713776+00:00"
+    },
+    {
+      "id": "clean_shipments_rows",
+      "value": 500000,
+      "value_type": "int",
+      "source_cells": [
+        6
+      ],
+      "computation_hash": "fa20838b1d99df679fdcee9c3e2ab8f6a7a7c49639e70cbf7bd48ff8d402c7fd",
+      "timestamp": "2026-12-17T13:10:12.752466+00:00"
+    },
+    {
+      "id": "decline_otd_pct",
+      "value": 68.17,
+      "value_type": "float",
+      "source_cells": [
+        7
+      ],
+      "computation_hash": "943ce3525a1e53e60c7808602ba825960069cefe70735314d05aa11dc33d36b8",
+      "timestamp": "2026-12-17T13:10:12.950750+00:00"
+    },
+    {
+      "id": "driver_tree_explained_pct",
+      "value": 99.2,
+      "value_type": "float64",
+      "source_cells": [
+        11
+      ],
+      "computation_hash": "6e909894fe2f6cb6efacb2a374a6d5e71a0035de233cae8a47665b343ce0f6f1",
+      "timestamp": "2026-12-17T13:11:27.025449+00:00"
+    },
+    {
+      "id": "driver_tree_residual_pp",
+      "value": -0.2,
+      "value_type": "float64",
+      "source_cells": [
+        11
+      ],
+      "computation_hash": "930da71b999be83994cd42b60ae377298f310555862474e0557ffc752d2f9b58",
+      "timestamp": "2026-12-17T13:11:27.025449+00:00"
+    },
+    {
+      "id": "duplicate_scans_removed",
+      "value": 19701,
+      "value_type": "int",
+      "source_cells": [
+        5
+      ],
+      "computation_hash": "dfb9da289830063c8eb1aab7db24485037aaf2629a134c86426d853322a8f7ff",
+      "timestamp": "2026-12-17T13:10:08.951527+00:00"
+    },
+    {
+      "id": "ew_baseline_false_alarms",
+      "value": 21,
+      "value_type": "int",
+      "source_cells": [
+        13
+      ],
+      "computation_hash": "b1154ab306ccaa0a49c002a3e6bc851b8a9bc137a62886526704c93f908bbbdc",
+      "timestamp": "2026-12-17T13:11:32.066210+00:00"
+    },
+    {
+      "id": "ew_first_alert_week",
+      "value": "2026-06-01",
+      "value_type": "str",
+      "source_cells": [
+        13
+      ],
+      "computation_hash": "3b58a07bf7da6265b3bd071d6e01de9a14ada150f1910805e7289b9b5697e5f8",
+      "timestamp": "2026-12-17T13:11:32.066210+00:00"
+    },
+    {
+      "id": "h1_clustered_effect_pp",
+      "value": -16.99,
+      "value_type": "float",
+      "source_cells": [
+        10
+      ],
+      "computation_hash": "52d5b05f3e11118fb4e86401450ae6ef0b26c7126d114d83d638a5772f379c1d",
+      "timestamp": "2026-12-17T13:11:20.110701+00:00"
+    },
+    {
+      "id": "h1_cohens_d",
+      "value": -0.526,
+      "value_type": "float",
+      "source_cells": [
+        10
+      ],
+      "computation_hash": "56a897b91976fca885a0d6f2fb93462552e6042b32508bfb4b03920efa2a433d",
+      "timestamp": "2026-12-17T13:11:20.110701+00:00"
+    },
+    {
+      "id": "h2_clustered_pp_per_hr",
+      "value": -3.36,
+      "value_type": "float",
+      "source_cells": [
+        10
+      ],
+      "computation_hash": "38ac5f976361bafa5d1397bc442644429fe7b70495129563daeaa0e3b1c05b88",
+      "timestamp": "2026-12-17T13:11:20.110701+00:00"
+    },
+    {
+      "id": "h2_dwell_cohens_d",
+      "value": 1.139,
+      "value_type": "float",
+      "source_cells": [
+        10
+      ],
+      "computation_hash": "50e21756b038894d51aa4c8a379b144ec772a54806e645d479843ad1b4313a55",
+      "timestamp": "2026-12-17T13:11:20.110701+00:00"
+    },
+    {
+      "id": "h3_breakdown_cohens_d",
+      "value": 0.002,
+      "value_type": "float",
+      "source_cells": [
+        10
+      ],
+      "computation_hash": "e39c2e19ac72c4603312b4df2954c0007499a58f6109c1a3420890a467af03bc",
+      "timestamp": "2026-12-17T13:11:20.110701+00:00"
+    },
+    {
+      "id": "h4_distance_cohens_d",
+      "value": -0.001,
+      "value_type": "float",
+      "source_cells": [
+        10
+      ],
+      "computation_hash": "b5dd6722c384e943035773dc082d82b291d2d5478ad08cb6c57fc95845e3aeaf",
+      "timestamp": "2026-12-17T13:11:20.110701+00:00"
+    },
+    {
+      "id": "h5_mix_cohens_d",
+      "value": 0.332,
+      "value_type": "float",
+      "source_cells": [
+        10
+      ],
+      "computation_hash": "e793f42df55499efd38e01765a2d1adea15acc44a16b1db898b22d3b0d7f9565",
+      "timestamp": "2026-12-17T13:11:20.110701+00:00"
+    },
+    {
+      "id": "h6_nonfest_yoy_cohens_d",
+      "value": -0.635,
+      "value_type": "float",
+      "source_cells": [
+        10
+      ],
+      "computation_hash": "77d54f838c6663bef906c5ca76a301739ae4dc268c93dd7d4b41e5fb44a5af7f",
+      "timestamp": "2026-12-17T13:11:20.110701+00:00"
+    },
+    {
+      "id": "impossible_scan_sequences",
+      "value": 4960,
+      "value_type": "int",
+      "source_cells": [
+        5
+      ],
+      "computation_hash": "8674ce27665e57393758d1ca90b1bbea82fe6c801786db6559112f93564438dc",
+      "timestamp": "2026-12-17T13:10:11.680942+00:00"
+    },
+    {
+      "id": "kitagawa_inter_pp",
+      "value": -3.1,
+      "value_type": "float",
+      "source_cells": [
+        9
+      ],
+      "computation_hash": "916d22f1abaac639afe752518eadb362023ca66021df6241419d5e36fda82393",
+      "timestamp": "2026-12-17T13:11:17.700026+00:00"
+    },
+    {
+      "id": "kitagawa_mix_pp",
+      "value": -5.1,
+      "value_type": "float",
+      "source_cells": [
+        9
+      ],
+      "computation_hash": "5fb55665dc363cf464941ef5d06437ab39841db40fc2c75fe69da2b5573c1858",
+      "timestamp": "2026-12-17T13:11:17.700026+00:00"
+    },
+    {
+      "id": "kitagawa_rate_pp",
+      "value": -16.14,
+      "value_type": "float",
+      "source_cells": [
+        9
+      ],
+      "computation_hash": "07087a5358f1e827f62b6eef38d78d869a69a5a5333f69b1ce9b95d08e4446e7",
+      "timestamp": "2026-12-17T13:11:17.700026+00:00"
+    },
+    {
+      "id": "missing_scan_shipments",
+      "value": 14684,
+      "value_type": "int",
+      "source_cells": [
+        5
+      ],
+      "computation_hash": "313f885c40a0d890fee116a35a8a32693eb6ad85870bc8f01af6f673b352ba55",
+      "timestamp": "2026-12-17T13:10:11.680942+00:00"
+    },
+    {
+      "id": "otd_definition_mismatch_count",
+      "value": 0,
+      "value_type": "int",
+      "source_cells": [
+        7
+      ],
+      "computation_hash": "7a45a671195ba73c548236d1a766b841e26f6db6d30650cab659fa1191841124",
+      "timestamp": "2026-12-17T13:10:12.950750+00:00"
+    },
+    {
+      "id": "otd_drop_pp",
+      "value": -24.34,
+      "value_type": "float",
+      "source_cells": [
+        7
+      ],
+      "computation_hash": "999cf1249c977dc1dc53bf80737a6b512972a25b1b11eeaf541fcac661c08364",
+      "timestamp": "2026-12-17T13:10:12.950750+00:00"
+    },
+    {
+      "id": "raw_scans_rows",
+      "value": 1004789,
+      "value_type": "int",
+      "source_cells": [
+        2
+      ],
+      "computation_hash": "94b15deb1411be42ad0f0da0f4c0be45c8c0ff74c8ddac5556feb7b92eab939d",
+      "timestamp": "2026-12-17T13:09:40.357653+00:00"
+    },
+    {
+      "id": "raw_shipments_rows",
+      "value": 500000,
+      "value_type": "int",
+      "source_cells": [
+        2
+      ],
+      "computation_hash": "160480e263b3bac5766b47d11bf6ab2f6bd1f8f42371818f8749ba24c2ab2253",
+      "timestamp": "2026-12-17T13:09:40.357653+00:00"
+    },
+    {
+      "id": "raw_total_rows",
+      "value": 1506049,
+      "value_type": "int",
+      "source_cells": [
+        2
+      ],
+      "computation_hash": "204b9ff1a44187d5adcc278ccda75907a6d275b13b47234707775f852c5504fc",
+      "timestamp": "2026-12-17T13:09:40.357653+00:00"
+    },
+    {
+      "id": "renamed_shipments_count",
+      "value": 129515,
+      "value_type": "int",
+      "source_cells": [
+        3
+      ],
+      "computation_hash": "5a90751b8e6e8aa173d86f4524c718f410a04d0f540c142f3955178a17a8ba8f",
+      "timestamp": "2026-12-17T13:09:42.056538+00:00"
+    },
+    {
+      "id": "shapley_dwell_pp",
+      "value": -13.75,
+      "value_type": "float64",
+      "source_cells": [
+        11
+      ],
+      "computation_hash": "3dd5d27e2f4b1fa0a0e282193ef8e3a6674a642e2ff981985ca9e1b9eaf47211",
+      "timestamp": "2026-12-17T13:11:27.025449+00:00"
+    },
+    {
+      "id": "shapley_mix_pp",
+      "value": -6.61,
+      "value_type": "float64",
+      "source_cells": [
+        11
+      ],
+      "computation_hash": "49a73bc59bfecdc063fadf974383b5eb491fffa216cf118025b52388f7e65eb3",
+      "timestamp": "2026-12-17T13:11:27.025449+00:00"
+    },
+    {
+      "id": "shapley_network_pp",
+      "value": -3.79,
+      "value_type": "float64",
+      "source_cells": [
+        11
+      ],
+      "computation_hash": "838aa7bb3a8aa71aeba92d996f5944dbeea3b77569151f159c4275d47fe233ff",
+      "timestamp": "2026-12-17T13:11:27.025449+00:00"
+    },
+    {
+      "id": "unlabeled_timestamp_count",
+      "value": 75019,
+      "value_type": "int",
+      "source_cells": [
+        4
+      ],
+      "computation_hash": "b1b999838cd729930175a0326d8c515a87f7860dd65cf853b58f40f75cf7ef2b",
+      "timestamp": "2026-12-17T13:09:54.969257+00:00"
+    },
+    {
+      "id": "utc_timestamp_count",
+      "value": 124769,
+      "value_type": "int",
+      "source_cells": [
+        4
+      ],
+      "computation_hash": "edced4ba7c4a14cdc50ef4ad52e6847a9c290c29c335ea4b1d146183f82d03e6",
+      "timestamp": "2026-12-17T13:09:54.969257+00:00"
+    },
+    {
+      "id": "validation_all_drivers_matched",
+      "value": 1,
+      "value_type": "int",
+      "source_cells": [
+        14
+      ],
+      "computation_hash": "720503bd46d7bc0ff885dc8a435fdbb43322db7cd3afcb5b61b26fe1c405fa9c",
+      "timestamp": "2026-12-17T13:11:32.094014+00:00"
+    },
+    {
+      "id": "yoy_fest_2025_pct",
+      "value": 90.16,
+      "value_type": "float",
+      "source_cells": [
+        8
+      ],
+      "computation_hash": "8e450ff11041083f500d8e0a8ed70d82dfd245606e79b1dccdce425c5da537c7",
+      "timestamp": "2026-12-17T13:11:17.090066+00:00"
+    },
+    {
+      "id": "yoy_fest_2026_pct",
+      "value": 64.99,
+      "value_type": "float",
+      "source_cells": [
+        8
+      ],
+      "computation_hash": "ba7aacd39d5403054f6eab6dae08c09bcffd1c6a894704ee0a60f619cb888d3f",
+      "timestamp": "2026-12-17T13:11:17.090066+00:00"
+    },
+    {
+      "id": "yoy_fest_drop_pp",
+      "value": -25.17,
+      "value_type": "float",
+      "source_cells": [
+        8
+      ],
+      "computation_hash": "0139700d70ecba02a1a8ee3a4d565b3728c760509d67138aab3a86d8240402b0",
+      "timestamp": "2026-12-17T13:11:17.090066+00:00"
+    },
+    {
+      "id": "yoy_nonfest_2025_pct",
+      "value": 92.79,
+      "value_type": "float",
+      "source_cells": [
+        8
+      ],
+      "computation_hash": "511f7c71be62e7e50c2718634a3daa3ef9f903ea06aa01d46002b030a7e25b2d",
+      "timestamp": "2026-12-17T13:11:17.089068+00:00"
+    },
+    {
+      "id": "yoy_nonfest_2026_pct",
+      "value": 68.98,
+      "value_type": "float",
+      "source_cells": [
+        8
+      ],
+      "computation_hash": "54cf86e0b0d4283fa2bd15797b48a525b420ff4756a03f9b58b2dc2e124ed379",
+      "timestamp": "2026-12-17T13:11:17.090066+00:00"
+    },
+    {
+      "id": "yoy_nonfest_drop_pp",
+      "value": -23.81,
+      "value_type": "float",
+      "source_cells": [
+        8
+      ],
+      "computation_hash": "365c8d918b78064889bca8765c29be0a1e6a59895c527d8102157ab77c785287",
+      "timestamp": "2026-12-17T13:11:17.090066+00:00"
+    }
+  ],
+  "transformations": [
+    {
+      "operation_name": "canonicalize_shipments_hub_ids",
+      "operation_type": "cleaning",
+      "rows_before": 500000,
+      "rows_after": 500000,
+      "net_change": 0,
+      "timestamp": "2026-12-17T13:09:40.968082+00:00",
+      "success": true,
+      "error_message": null
+    },
+    {
+      "operation_name": "canonicalize_scans_hub_ids",
+      "operation_type": "cleaning",
+      "rows_before": 1004789,
+      "rows_after": 1004789,
+      "net_change": 0,
+      "timestamp": "2026-12-17T13:09:42.037013+00:00",
+      "success": true,
+      "error_message": null
+    },
+    {
+      "operation_name": "normalize_timestamps_to_ist",
+      "operation_type": "cleaning",
+      "rows_before": 500000,
+      "rows_after": 500000,
+      "net_change": 0,
+      "timestamp": "2026-12-17T13:09:54.794688+00:00",
+      "success": true,
+      "error_message": null
+    },
+    {
+      "operation_name": "deduplicate_warehouse_scans",
+      "operation_type": "cleaning",
+      "rows_before": 1004789,
+      "rows_after": 985088,
+      "net_change": -19701,
+      "timestamp": "2026-12-17T13:10:08.951527+00:00",
+      "success": true,
+      "error_message": null
+    },
+    {
+      "operation_name": "join_shipments_routes",
+      "operation_type": "join",
+      "rows_before": 500000,
+      "rows_after": 500000,
+      "net_change": 0,
+      "timestamp": "2026-12-17T13:10:11.901103+00:00",
+      "success": true,
+      "error_message": null
+    },
+    {
+      "operation_name": "join_shipments_vehicles",
+      "operation_type": "join",
+      "rows_before": 500000,
+      "rows_after": 500000,
+      "net_change": 0,
+      "timestamp": "2026-12-17T13:10:12.121353+00:00",
+      "success": true,
+      "error_message": null
+    },
+    {
+      "operation_name": "join_shipments_scans",
+      "operation_type": "join",
+      "rows_before": 500000,
+      "rows_after": 500000,
+      "net_change": 0,
+      "timestamp": "2026-12-17T13:10:12.730950+00:00",
+      "success": true,
+      "error_message": null
+    }
+  ],
+  "statistical_comparisons": [
+    {
+      "test_type": "t-test",
+      "effect_size": -0.526,
+      "confidence_interval": [
+        -0.537,
+        -0.515
+      ],
+      "p_value": 0.0,
+      "source_cell": 10
+    },
+    {
+      "test_type": "t-test",
+      "effect_size": 1.139,
+      "confidence_interval": [
+        1.132,
+        1.146
+      ],
+      "p_value": 0.0,
+      "source_cell": 10
+    },
+    {
+      "test_type": "t-test",
+      "effect_size": 0.002,
+      "confidence_interval": [
+        -0.004,
+        0.009
+      ],
+      "p_value": 0.4465172762581454,
+      "source_cell": 10
+    },
+    {
+      "test_type": "t-test",
+      "effect_size": -0.001,
+      "confidence_interval": [
+        -0.008,
+        0.005
+      ],
+      "p_value": 0.6827969008171038,
+      "source_cell": 10
+    },
+    {
+      "test_type": "t-test",
+      "effect_size": 0.332,
+      "confidence_interval": [
+        0.325,
+        0.338
+      ],
+      "p_value": 0.0,
+      "source_cell": 10
+    },
+    {
+      "test_type": "t-test",
+      "effect_size": -0.635,
+      "confidence_interval": [
+        -0.644,
+        -0.626
+      ],
+      "p_value": 0.0,
+      "source_cell": 10
+    }
+  ],
+  "deviations": [],
+  "manifest_hash": "91882e17578db1b8d4dd7e802f27bd0638f1e6619eb6d30ee902c968fa88f7db"
+}

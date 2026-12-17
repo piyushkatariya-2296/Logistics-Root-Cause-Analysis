@@ -1,0 +1,8 @@
+operation_name,type,rows_before,rows_after,net_change,status,timestamp,error_message
+canonicalize_shipments_hub_ids,cleaning,500000,500000,0,Success,2026-12-17T13:09:40.968082+00:00,
+canonicalize_scans_hub_ids,cleaning,1004789,1004789,0,Success,2026-12-17T13:09:42.037013+00:00,
+normalize_timestamps_to_ist,cleaning,500000,500000,0,Success,2026-12-17T13:09:54.794688+00:00,
+deduplicate_warehouse_scans,cleaning,1004789,985088,-19701,Success,2026-12-17T13:10:08.951527+00:00,
+join_shipments_routes,join,500000,500000,0,Success,2026-12-17T13:10:11.901103+00:00,
+join_shipments_vehicles,join,500000,500000,0,Success,2026-12-17T13:10:12.121353+00:00,
+join_shipments_scans,join,500000,500000,0,Success,2026-12-17T13:10:12.730950+00:00,

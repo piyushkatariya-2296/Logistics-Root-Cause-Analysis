@@ -1,0 +1,65 @@
+{
+  "seed": 42,
+  "total_rows": 1506049,
+  "baseline_otd": 0.9251,
+  "decline_otd": 0.6817,
+  "otd_drop_pp": -24.34,
+  "causal_drivers": [
+    {
+      "hypothesis": "H2",
+      "name": "Warehouse dwell time surge at HUB_02, HUB_05, HUB_07, HUB_11",
+      "size": "Large (top driver)",
+      "affected_hubs": [
+        "HUB_02",
+        "HUB_05",
+        "HUB_07",
+        "HUB_11"
+      ],
+      "start_date": "2026-06-01"
+    },
+    {
+      "hypothesis": "H1",
+      "name": "Network change transfer disruption at HUB_03, HUB_06, HUB_09",
+      "size": "Medium",
+      "affected_hubs": [
+        "HUB_03",
+        "HUB_06",
+        "HUB_09"
+      ],
+      "start_date": "2026-05-15"
+    },
+    {
+      "hypothesis": "H5",
+      "name": "Service mix shift toward Express shipments (20% -> 34%)",
+      "size": "Small"
+    }
+  ],
+  "false_causes": [
+    {
+      "hypothesis": "H3",
+      "name": "Vehicle breakdowns / fleet age (flat trend, not a driver of decline)"
+    },
+    {
+      "hypothesis": "H4",
+      "name": "Route changes / longer distances (no distance increase)"
+    }
+  ],
+  "confounder": {
+    "hypothesis": "H6",
+    "name": "Festive-season volume peaks (Oct-Nov in both 2025 and 2026; seasonal dip, not structural decline)"
+  },
+  "hub_rename_mapping": {
+    "KOL_NORTH": "HUB_01",
+    "KOL_SOUTH": "HUB_02",
+    "HOW_MAIN": "HUB_03",
+    "DGP_WEST": "HUB_04",
+    "SLG_GATE": "HUB_05",
+    "ASN_YARD": "HUB_06",
+    "KGP_LINK": "HUB_07",
+    "HLD_PORT": "HUB_08",
+    "BRM_EAST": "HUB_09",
+    "MLD_HUB": "HUB_10",
+    "BWN_CEN": "HUB_11",
+    "RNG_DEP": "HUB_12"
+  }
+}

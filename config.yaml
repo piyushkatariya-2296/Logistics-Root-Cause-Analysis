@@ -1,0 +1,29 @@
+random_seed: 42
+phases:
+  - name: analysis
+    cell_tags:
+      - cleaning
+      - eda
+      - hypothesis_testing
+      - driver_tree
+      - causal_defence
+      - early_warning
+    allowed_paths:
+      - data/*.csv
+  - name: validation
+    cell_tags:
+      - validation
+    allowed_paths:
+      - data/*.csv
+      - ground_truth/*
+data_sources:
+  shipments.csv: synthetic
+  routes.csv: synthetic
+  vehicles.csv: synthetic
+  warehouse_scans.csv: synthetic
+expected_inputs:
+  - data/shipments.csv
+  - data/routes.csv
+  - data/vehicles.csv
+  - data/warehouse_scans.csv
+output_directory: outputs

@@ -1,0 +1,7 @@
+order_id,region,amount,delivery_days
+101,North,250.0,2
+102,South,180.5,3
+103,North,320.0,1
+104,East,,4
+105,West,410.0,2
+106,South,195.0,3

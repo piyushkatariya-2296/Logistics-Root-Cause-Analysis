@@ -1,0 +1,2 @@
+operation_name,type,rows_before,rows_after,net_change,status,timestamp,error_message
+drop_missing_amount,cleaning,6,5,-1,Success,2026-12-17T12:51:37.164527+00:00,

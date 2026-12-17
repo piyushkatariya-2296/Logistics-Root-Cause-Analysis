@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reproana"
+version = "0.1.0"
+description = "Reproducible Data Analysis Workflow System"
+requires-python = ">=3.8"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scipy",
+    "nbformat",
+    "nbconvert",
+    "jupyter-client",
+    "Jinja2",
+    "PyYAML",
+    "click",
+]
+
+[project.scripts]
+reproana = "reproana.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

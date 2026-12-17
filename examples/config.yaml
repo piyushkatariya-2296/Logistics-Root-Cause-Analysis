@@ -1,0 +1,18 @@
+random_seed: 42
+phases:
+  - name: analysis
+    cell_tags:
+      - data_loading
+      - modeling
+    allowed_paths:
+      - examples/data/*.csv
+  - name: validation
+    cell_tags:
+      - validation
+    allowed_paths:
+      - examples/data/ground_truth/*
+data_sources:
+  sample_sales.csv: real
+expected_inputs:
+  - examples/data/sample_sales.csv
+output_directory: examples/outputs
